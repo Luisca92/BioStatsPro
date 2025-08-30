@@ -2176,6 +2176,23 @@ input, select, textarea {
   transition: transform 0.2s ease;  /* keep hover animation */
 }
 
+/* Make all videos responsive */
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Optional: fine-tune for smaller screens */
+@media (max-width: 768px) {
+  video {
+    width: 100%;
+  }
+}
+
+
 /* Override any fixed heights on smaller screens */
 @media screen and (max-width: 1245px) {
   .title-img {
